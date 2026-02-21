@@ -1,0 +1,32 @@
+{
+    "Fuego": {
+        "Hielo": 2.0,
+        "Tierra": 1.2,
+        "Agua": 0.5
+    },
+    "Hielo": {
+        "Tierra": 2.0,
+        "Aire": 1.2,
+        "Fuego": 0.5
+    },
+    "Tierra": {
+        "Electrico": 2.0,
+        "Fuego": 0.8,
+        "Agua": 0.8
+    },
+    "Aire": {
+        "Tierra": 1.2,
+        "Agua": 0.8,
+        "Electrico": 0.5
+    },
+    "Agua": {
+        "Fuego": 2.0,
+        "Tierra": 1.2,
+        "Electrico": 0.5
+    },
+    "Electrico": {
+        "Agua": 2.0,
+        "Aire": 1.2,
+        "Tierra": 0.5
+    }
+}
